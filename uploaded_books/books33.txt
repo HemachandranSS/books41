@@ -31,4 +31,3 @@ Google_Anthos_in_Action_-_Antonio_Gulli
 Graph_Neural_Networks_in_Action_-_Keita_Broadwater
 gRPC_Microservices_in_Go_-_Huseyin_Babal
 Hugging_Face_in_Action_MEAP_V5_-_Wei-Meng_Lee
-Java_8_in_Action_-_Raoul-Gabriel_Urma
